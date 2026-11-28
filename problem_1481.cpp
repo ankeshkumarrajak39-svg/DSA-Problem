@@ -23,7 +23,7 @@
 #include <cctype>
 #include <cstring>
 #include <limits>
-int findLeastNumOfUniqueInts(vector<int>& arr, int k) {
+int findLeastNumOfUniqueInts(vector<int> &arr, int k) {
         unordered_map<int, int> mp;
 
         for (int i = 0; i < arr.size(); i++) {
