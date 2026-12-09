@@ -5,7 +5,7 @@ using namespace std;
 
 class Solution {
 public:
-    int beautySum(string s) {
+    int beautySum (string s) {
         int n = s.length();
         int sumOfBeauty = 0;
 
@@ -25,6 +25,7 @@ public:
 
                     maxi = max(maxi, freq[ch]);
                     mini = min(mini, freq[ch]);
+                    
                 }
 
                 sumOfBeauty += (maxi - mini);
