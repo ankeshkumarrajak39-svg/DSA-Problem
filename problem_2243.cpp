@@ -7,6 +7,8 @@ using namespace std;
 string digitSum(string s, int k) {
 
     while (s.length() > k) {
+
+        
         string ans = "";
         int sum = 0;
 
