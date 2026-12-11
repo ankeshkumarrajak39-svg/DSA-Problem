@@ -5,6 +5,8 @@ using namespace std;
 int main()
 {
   vector<int> nums = {8, 28, 42, 58, 75};
+
+  
   int score1 = abs(nums[nums.size() - 1] - nums[2]);
   int score2 = abs(nums[nums.size() - 3] - nums[0]);
   int score3 = abs(nums[1] - nums[nums.size() - 2]);
