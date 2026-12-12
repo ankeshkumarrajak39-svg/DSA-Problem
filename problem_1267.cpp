@@ -5,9 +5,16 @@
 #include<unordered_map>
 using namespace std;
 
+
+
+
 int Countserver(vector<vector<int>> servers){
 
+
+
     unordered_map<int, int> rowCount;
+
+    
     unordered_map<int, int> colCount;
 
     // Count servers in each row and column
