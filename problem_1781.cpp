@@ -37,6 +37,8 @@ public:
 };
 
 int main() {
+
+    
     string s;
     cout << "Enter string: ";
     cin >> s;
