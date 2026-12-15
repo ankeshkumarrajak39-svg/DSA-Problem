@@ -45,6 +45,8 @@ int minimumDeletions(string s) {
     }
 
 int main() {
+
+    
   cout<<minimumDeletions("aaabaabab");
   
   return 0;
