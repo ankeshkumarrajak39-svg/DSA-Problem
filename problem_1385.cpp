@@ -18,7 +18,11 @@ int findTheDistanceValue(vector<int>& arr1, vector<int>& arr2, int d) {
         return ret;
     }
 
+
+
 int main(){
+
+    
   vector<int>arr1={4,5,8};
 
   
