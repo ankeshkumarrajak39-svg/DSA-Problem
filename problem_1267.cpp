@@ -17,7 +17,13 @@ int Countserver(vector<vector<int>> servers){
     
     unordered_map<int, int> colCount;
 
+
+
+
+
     // Count servers in each row and column
+
+    
     for(int i = 0; i < servers.size(); i++){
         for(int j = 0; j < servers[i].size(); j++){
             if(servers[i][j] == 1){
