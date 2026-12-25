@@ -12,7 +12,7 @@ int minimumCost(vector<int>& nums) {
 int main() {
     vector<int> nums = {10, 3, 1, 1};
 
-    cout << minimumCost(nums) << endl;
+    cout << minimumCost(nums) ;
 
-    return 0;
+    return 0;//kakdjlkfjkdjfksjfkl
 }
