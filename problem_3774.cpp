@@ -32,4 +32,4 @@ int main() {
     cout << obj.absDifference(nums, k) << endl;
 
     return 0;
-}
+}//done
