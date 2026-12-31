@@ -14,7 +14,7 @@ string kthDistinct(vector<string>& arr, int k) {
 
     int count = 0;
 
-    for (int i = 0; i < arr.size(); i++) {
+    for (int i = 0; i < arr.size(); i++) {//fsfs
         if (mp[arr[i]] == 1) {
             count++;
         }
