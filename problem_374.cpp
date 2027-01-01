@@ -1,57 +1,48 @@
 
-#include<iostream>
-#include<vector>
-#include<map>
-
+#include <iostream>
 using namespace std;
 
-class Solution {
-public:
-    vector<int> topKFrequent(vector<int>& nums, int k) {
-        map<int, int> mp;
+int pick = 6;  // Secret picked number
 
-        for(int i = 0; i < nums.size(); i++) {
-            mp[nums[i]]++;
-        }
-
-        vector<int> ans;
-
-        multimap<int, int, greater<int>> sorted;
-
-        for(auto x : mp) {
-            sorted.insert({x.second, x.first});
-        }
-
-        int count = 0;
-
-        for(auto x : sorted) {
-            ans.push_back(x.second);
-            count++;
-
-            if(count == k) {
-                return ans;
-            }
-        }
-
-        return ans;
+int guess(int num) {
+    if (num > pick) {
+        return -1;
     }
-};
+    else if (num < pick) {
+        return 1;
+    }
+    else {
+        return 0;
+    }
+}
+
+int guessNumber(int n) {
+    int low = 1;
+    int high = n;
+
+    while (low <= high) {
+        int mid = low + (high - low) / 2;
+
+        int ans = guess(mid);
+
+        if (ans == 0) {
+            return mid;
+        }
+        else if (ans == 1) {
+            low = mid + 1;
+        }
+        else {
+            high = mid - 1;
+        }
+    }
+
+    return -1;
+}
 
 int main() {
-    Solution obj;
+    int n = 10;
 
-    vector<int> nums = {1, 1, 1, 2, 2, 3};
-    int k = 2;
-
-    vector<int> ans = obj.topKFrequent(nums, k);
-
-    cout << "Top K Frequent Elements: ";
-
-    for(int x : ans) {
-        cout << x << " ";
-    }
-
-    cout << endl;
+    cout << "Picked number: " << guessNumber(10);
 
     return 0;
 }
